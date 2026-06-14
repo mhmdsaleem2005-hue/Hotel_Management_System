@@ -1,0 +1,2 @@
+# Hotel_Management_System
+A comprehensive desktop application for end-to-end hotel operations management.Built with Java Swing UI and MySQL persistent storage,the system handles guests &amp;documents, rooms &amp; status, reservations &amp; packages, services &amp; requests,invoices &amp; payments, and reports &amp; user accounts.Designed as a standalone solution for front-desk staff and management
